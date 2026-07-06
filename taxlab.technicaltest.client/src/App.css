@@ -1,0 +1,61 @@
+﻿#root {
+    margin: 0 auto;
+    padding: 1rem;
+    text-align: center;
+    border: hidden;
+
+    --control-border: #cdd9ed;
+    --input-border-focus: #275efe;
+    --input-placeholder: #cbd1dc;
+    --button-background: #efefef;
+}
+
+th, td {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+input {
+    border-radius: 6px;
+    border: 1px solid var(--control-border);
+    padding: 8px;
+    line-height: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: inherit;
+    margin: 10px 5px;
+    -webkit-appearance: none;
+
+    &::placeholder {
+        color: var(--input-placeholder);
+    }
+
+    &:focus {
+        outline: none;
+        border-color: var(--input-border-focus);
+    }
+}
+
+button {
+    border-radius: 6px;
+    border: 1px solid var(--control-border);
+    background: var(--button-background);
+    padding: 8px;
+    line-height: 16px;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: inherit;
+    margin: 10px 5px;
+}

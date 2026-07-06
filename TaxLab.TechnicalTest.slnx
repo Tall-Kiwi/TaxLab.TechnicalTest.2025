@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="Data/Data.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="TaxEngine/TaxEngine.csproj" />
+  <Project Path="taxlab.technicaltest.client/taxlab.technicaltest.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="TaxLab.TechnicalTest.Server/TaxLab.TechnicalTest.Server.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
